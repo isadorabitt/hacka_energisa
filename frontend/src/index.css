@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply antialiased; }
+  body {
+    @apply bg-[#F8FAFC] text-[#0F172A] font-sans text-[15px] leading-relaxed;
+  }
+  /* Foco visível para navegação por teclado (acessibilidade) */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-[#1E3A8A];
+  }
+}
+
+/* Skip link – visível ao receber foco (acessibilidade) */
+.skip-link:focus {
+  top: 1rem;
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-[#E2E8F0] rounded-2xl shadow-card;
+  }
+  .input-base {
+    @apply w-full px-3 py-2 rounded-xl border border-[#E2E8F0] text-[#0F172A] placeholder-[#64748B] text-sm;
+    @apply focus:outline-none focus:ring-1 focus:ring-[#2563EB] focus:border-[#2563EB];
+  }
+  .btn-primary {
+    @apply px-4 py-2 rounded-xl bg-[#1E3A8A] text-white text-sm font-medium transition-colors;
+    @apply hover:bg-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:ring-offset-1;
+  }
+}
+
+.leaflet-container { font-family: inherit; }
+.custom-marker { background: transparent !important; border: none !important; }
+
+/* Tooltip do mapa coroplético - nome completo e % ao passar o mouse */
+.choropleth-label {
+  font-size: 14px !important;
+  background: #ffffff !important;
+  color: #0F172A !important;
+  padding: 10px 14px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  border: 2px solid #334155 !important;
+  font-family: inherit !important;
+}
+.choropleth-tooltip-content strong {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #0F172A !important;
+  display: block;
+  margin-bottom: 4px;
+}
+.choropleth-tooltip-content span {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #1E3A8A !important;
+}
+
+/* Scrollbar customizada para listas */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #F1F5F9;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

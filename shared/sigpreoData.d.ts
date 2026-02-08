@@ -1,0 +1,23 @@
+export const VARIACAO_POR_ESTADO: Record<string, number>;
+export const VARIACAO_PERCENTUAL: number;
+export const TOTAL_OCORRENCIAS: number;
+export const MAPA_IMRE: { ano2024: number; ano2025: number; variacao: number };
+export const OCORRENCIAS_POR_TIPO: { label: string; value: number; color: string }[];
+export const EVOLUCAO_IMRE: { month: string; value: number }[];
+export const EVOLUCAO_MENSAL: { mes: string; valor: number }[];
+export const RANKING_MUNICIPIOS: { nome: string; imre: number; risco: string }[];
+export const ZONAS_CRITICAS: { nome: string; nivel: string }[];
+export const DISTRIBUICAO_CLASSIFICACAO: { label: string; value: number; pct: number; color: string; bg: string; border: string }[];
+export const TOP_ZONAS: { nome: string; indice: number; classificacao: string; descricao: string }[];
+export const VETORES_RISCO: { label: string; pct: number; color: string }[];
+export const EFFICIENCY: { predictedReduction: number; maintenanceCoverage: number; responseTime: number };
+export const ALERTAS_RECENTES: { texto: string; hora: string }[];
+export const ANALISE_DIARIA: {
+  ocorrencias24h: number;
+  variacao24h: number;
+  alertasCriticos: number;
+  zonasComIntervencao: number;
+  chamadosPreventivosExecutados: number;
+  tempoMedioResposta: number;
+};
+export const ANALISE_PREDITIVA: { dia: string; diaLabel: string; previsao: number; risco: string; zonas: number }[];

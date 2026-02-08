@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" fill="none">
+  <!-- �cone: torre de transmiss�o + raio -->
+  <g transform="translate(0, 4)">
+    <!-- Ondas -->
+    <path d="M14 22 Q32 14 50 22" stroke="#2563eb" stroke-width="1.2" fill="none" opacity="0.7"/>
+    <path d="M18 28 Q34 22 50 28" stroke="#3b82f6" stroke-width="1" fill="none" opacity="0.5"/>
+    <!-- Torre -->
+    <path d="M32 45 L32 10 L38 16 L38 45" stroke="#2563eb" stroke-width="1.8" fill="none"/>
+    <path d="M26 45 L32 38 L38 45 L32 50 Z" fill="#1e3a5f" stroke="#2563eb" stroke-width="1" opacity="0.9"/>
+    <!-- Raio -->
+    <path d="M36 18 L42 26 L39 26 L45 36 L33 28 L37 28 Z" fill="#ea580c"/>
+  </g>
+  <!-- SIG -->
+  <text x="52" y="40" font-family="Outfit, system-ui, sans-serif" font-size="24" font-weight="700" fill="#3b82f6">SIG</text>
+  <!-- PREO -->
+  <text x="98" y="40" font-family="Outfit, system-ui, sans-serif" font-size="24" font-weight="700" fill="#ea580c">PREO</text>
+  <!-- Subt�tulo -->
+  <text x="52" y="56" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="500" fill="#64748b">Plataforma Rede Sentinela</text>
+</svg>

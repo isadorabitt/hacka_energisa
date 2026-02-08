@@ -13,6 +13,8 @@ Sistema modular e escalável para concessionárias de energia, focado em:
 - **Banco:** PostgreSQL (opcional - modo demo sem banco)
 - **Autenticação:** JWT
 
+- VIDEO DEMO : https://youtu.be/4-7YlI7dcxE
+
 ### Como executar
 
 ```bash
